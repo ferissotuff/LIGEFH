@@ -1,0 +1,101 @@
+/*ESTILOS GENERALES DE LIGEFH*/
+body {
+    background-color: #171421;
+    color: #f4f0fa;
+    font-family: Arial, sans-serif;
+}
+/*ENCABEZADO PRINCIPAL*/
+h1 {
+    color: #B9A0FF;
+    text-align: center;
+}
+/*PARRAFOS*/
+p {
+    color: #c9c3d5;
+    text-align: center;
+}
+
+.bienvenida h2{
+    color:#B9A0FF;
+    text-align: center;
+}
+.bienvenida-contenido {
+    max-width: 900;
+    margin: 0 auto;
+}
+/*ENCABEZADO Y NAVEGACION*/
+header {
+    background-color: #211b30;
+    padding:15px 40px;
+      display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+header {
+    font-size: 26px;
+    margin: 0;
+}
+/*NAVEGACION*/
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+/*ESTILOS DE NAVEGACION*/
+nav a {
+    color: #D8D0E8;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+nav a:hover{
+    color: #B9A0FF;
+}
+/*SECCION PRINCIPAL*/
+main {
+    padding: 30px 20px;
+}
+main h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+main p {
+    max-width: 650px;
+    margin:0 auto 15px;
+    line-height: 1.7;
+}
+/*PRESENTACION DE LIGEFH*/
+.presentacion {
+    max-width: 900px;
+    margin: 60px auto 0;
+    padding: 30px;
+}.presentacion h2 {
+    color: #B9A0FF;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.presentacion p {
+    color: #c9c3d5;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+/*LOGO DE LIGEFH*/
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo-container img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+.logo-container h1 {
+    margin:0;
+}

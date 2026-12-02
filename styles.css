@@ -99,3 +99,94 @@ main p {
 .logo-container h1 {
     margin:0;
 }
+/*IMPORTANCIA DEL PENSAMIENTO CRITICO*/
+.importancia {
+    max-width: 900px;
+    margin: 10px auto 0;
+    padding: 30px;
+}
+.importancia h2 {
+    color: #B9A0FF;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.importancia p {
+    color: #C9C3D5;
+    font-size: 16px;
+    text-align: justify;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+/*PIE DE PAGINA*/
+.footer {
+    background-color: #211b30;
+    margin-top:70px;
+    padding: 45px 40px 15px;
+}
+.footer-contenido {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.footer-identidad,
+.footer-navegacion,
+.footer-contacto {
+    flex: 1;
+}
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.footer-logo img {
+    width: 40px;
+    height: 40px;
+    object-fit:contain;
+}
+.footer-logo h2 {
+    color: #B9A0FF;
+    font-size: 24px;
+    margin: 0;
+}
+.footer h3 {
+    color: #B9A0FF;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.footer p {
+    color: #C9C3D5;
+    font-size: 14px;
+    line-height: 1,7;
+    text-align: left;
+    margin-bottom: 10px;
+}
+.footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer li {
+    margin-bottom: 10px;
+}
+.footer a {
+    color: #C9C3D5;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer a:hover {
+    color: #B9A0FF;
+}
+.footer-inferior {
+    border-top: 1px solid #40364F;
+    margin-top: 35px;
+    padding-top: 15px;
+    text-align: center;
+}
+.footer-inferior p {
+    text-align: center;
+    font-size: 13px;
+    margin: 0;
+}

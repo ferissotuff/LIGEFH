@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La desigualdad de género | LIGEFH</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+            <img src="images/logo.png" alt="Logotipo LIGEFH">
+            </a>
+
+            <h1>LIGEFH</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="aprendizaje.html">Aprendizaje</a></li>
+                <li><a href="dilemas.html">Dilemas éticos</a></li>
+                <li><a href="evaluacion.html">Evaluación</a></li>
+                <li><a href="progresion.html">Progresión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="lectura-articulo">
+
+   <section class="encabezado-articulo">
+
+        <span class="numero-leccion"> LECCIÓN 01 </span>
+
+        <h2>Comprueba tus conocimientos</h2>
+
+        <p>
+            Pon a prueba los conocimientos adquiridos durante
+            las actividades de aprendizaje de LIGEFH.
+            Lee cuidadosamente cada pregunta y selecciona
+            la respuesta que consideres correcta.
+        </p>
+
+    </section>
+
+    <section class="contenido-articulo">
+
+        <h3>Instrucciones</h3>
+
+        <p>
+            Responde las preguntas seleccionando una sola opción.
+            Al finalizar, podrás conocer tu resultado.
+        </p>
+
+    </section>
+
+
+<section class="cuestionario">
+
+        <div class="progreso-cuestionario">
+            <span id="contador-preguntas">Pregunta 1 de 15</span>
+            <div class="barra-progreso">
+                <div class="progreso-actual"></div>
+            </div>
+        </div>
+
+        <div class="pregunta-actual">
+
+            <h3 id="texto-pregunta">¿Qué se entiende por desigualdad de género?</h3>
+
+            <div class="opciones-respuesta" id="contenedor-opciones">
+
+                <label class="opcion">
+                    <input type="radio" name="respuesta" value="A">
+                    <span>A) Las diferencias en las edades de las personas.</span>
+                </label>
+
+                <label class="opcion">
+                    <input type="radio" name="respuesta" value="B">
+                    <span>B) Las diferencias en oportunidades, responsabilidades y derechos por razones de género.</span>
+                </label>
+
+                <label class="opcion">
+                    <input type="radio" name="respuesta" value="C">
+                    <span>C) La diversidad de género.</span>
+                </label>
+
+                <label class="opcion">
+                    <input type="radio" name="respuesta" value="D">
+                    <span>D) Las diferencias de opiniones entre las personas.</span>
+                </label>
+
+            </div>
+
+        </div>
+
+        <div class="navegacion-cuestionario">
+            <button type="button" onclick="preguntaAnterior()">Anterior</button>
+            <button type="button" onclick="siguientePregunta()">Siguiente</button>
+        </div>
+
+    </section>
+    </main>
+  <script src="js/evaluacion.js"></script>
+</body>
+</html>

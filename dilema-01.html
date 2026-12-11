@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La desigualdad de género | LIGEFH</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+            <img src="images/logo.png" alt="Logotipo LIGEFH">
+            </a>
+
+            <h1>LIGEFH</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="aprendizaje.html">Aprendizaje</a></li>
+                <li><a href="dilemas.html">Dilemas éticos</a></li>
+                <li><a href="evaluacion.html">Evaluación</a></li>
+                <li><a href="progresion.html">Progresión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="lectura-articulo">
+        <section class="encabezado-articulo">
+        <span class="numero-leccion">LECCIÓN 01</span>
+        <h2>Reflexiona sobre la desigualdad de género</h2>
+        <p>
+            Basandote en los conocimientos adquiridos en la lección anterior,
+            reflexiona sobre los siguientes dilemas éticos y desarrolla
+            tus propias ideas mediante argumentos fundamentados.
+        </p>
+    </section>
+
+    <section class="contenido-articulo">
+
+        <h3>Instrucciones</h3>
+
+        <p>
+            Lee cuidadosamente cada pregunta y expresa tu postura.
+            Procura explicar tus razones, considerar diferentes perspectivas
+            y construir argumentos propios.
+        </p>
+ <div class="contenedor-dilema">
+
+         <div class="progreso-dilema">
+        <span>PROGRESO DE LA LECCIÓN</span>
+        <span id="contador-pregunta">01 / 06</span>
+    </div>
+
+    <div class="barra-progreso">
+        <div class="progreso-actual" id="barra-progreso"></div>
+    </div>
+
+    <span class="numero-leccion" id="numero-pregunta">
+        PREGUNTA 01
+    </span>
+
+    <h3 id="texto-pregunta">
+        ¿La desigualdad de género es algo natural del ser humano
+        o una construcción social que se ha desarrollado a través
+        de los años?
+    </h3>
+
+    <p id="indicacion-pregunta">
+        Desarrolla tu postura y explica los argumentos que la sustentan.
+    </p>
+
+    <textarea
+        class="respuesta-dilema"
+        id="respuesta-estudiante"
+        placeholder="Escribe tu respuesta aquí..."
+    ></textarea>
+
+    <div class="acciones-dilema">
+
+        <span>Tu razonamiento será evaluado mediante el SEPC-LIGEFH.</span>
+
+        <div class="botones-navegacion">
+
+        <button type="button" id="pregunta-anterior" hidden>
+            Pregunta anterior
+        </button>
+        <button type="button" id="siguiente-pregunta">
+            Siguiente pregunta
+        </button>
+
+    </div>
+
+</div>
+
+    </div>
+    </section>
+
+    <div class="finalizacion-dilemas"
+    id="finalizacion-dilemas" hidden>
+
+    <span 
+    class="numero-leccion">ACTIVIDAD COMPLETADA
+</span>
+
+<h3>Has terminado los dilemas éticos </h3>
+
+<p>
+    Has respondido las seis preguntas de reflexión. 
+    Ahora puedes continuar con la siguiente etapa de LIGEFH.
+</p>
+
+<a href="evaluacion-01.html"
+class="boton-continuar">
+Continuar Evaluación </a>
+
+</div>
+    <div class="navegacion-articulo">
+       
+        <a href="dilemas.html">← Volver a Dilemas Éticos</a>
+    </div>
+
+    </main>
+    <script src="js/dilemas.js"></script>
+</body>
+</html>
